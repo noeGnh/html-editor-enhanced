@@ -1,12 +1,11 @@
 import 'dart:convert';
-// ignore: avoid_web_libraries_in_flutter
+// ignore: deprecated_member_use, avoid_web_libraries_in_flutter
 import 'dart:html' as html;
 
 import 'package:flutter/foundation.dart';
 import 'package:html_editor_enhanced/html_editor.dart';
 import 'package:html_editor_enhanced/src/html_editor_controller_unsupported.dart'
     as unsupported;
-import 'package:meta/meta.dart';
 
 /// Controller for web
 class HtmlEditorController extends unsupported.HtmlEditorController {
