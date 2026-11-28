@@ -10,6 +10,8 @@ environment:
   flutter: '>=3.0.0'
 
 dependencies:
+  material_ui: ^1.11.1
+  cupertino_ui: ^1.1.7
   flutter:
     sdk: flutter
   # webview plugin
@@ -18,7 +20,7 @@ dependencies:
   visibility_detector: ^0.4.0+2
   # plugin to get when the keyboard is hidden via back (Android)
   # or "done" (iOS) to reset the editor's height
-  flutter_keyboard_visibility: ^6.0.0
+  flutter_keyboard_visibility: ^7.0.0
   # plugin to show a color picker for foreground/highlight color
   flex_color_picker: ^3.8.0
   # plugin to get files from filesystem
